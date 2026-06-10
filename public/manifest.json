@@ -1,0 +1,8 @@
+{
+  "name": "BAMBOO",
+  "short_name": "BAMBOO",
+  "theme_color": "#2F5D3A",
+  "background_color": "#1F3B28",
+  "display": "standalone",
+  "start_url": "/"
+}
